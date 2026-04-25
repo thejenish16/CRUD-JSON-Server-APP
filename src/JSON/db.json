@@ -1,0 +1,104 @@
+{
+  "cars": [
+    {
+      "id": "C101_Se",
+      "c_name": "Toyota Camry",
+      "c_price": 2800000,
+      "c_stock": 10,
+      "c_image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?q=80&w=800",
+      "c_category": "SUV",
+      "c_description": "2024 Toyota Camry with 2.5L 4-cylinder engine, 203 HP, and Toyota Safety Sense 3.0."
+    },
+    {
+      "id": "C102_SU",
+      "c_name": "Honda CR-V",
+      "c_price": 3500000,
+      "c_stock": 5,
+      "c_image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?q=80&w=800",
+      "c_category": "SUV",
+      "c_description": "2024 Honda CR-V Hybrid with 204 HP, AWD, and 12.3-inch touchscreen infotainment."
+    },
+    {
+      "id": "C103_Sp",
+      "c_name": "Ford Mustang GT",
+      "c_price": 5500000,
+      "c_stock": 3,
+      "c_image": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?q=80&w=800",
+      "c_category": "Sports",
+      "c_description": "2024 Ford Mustang GT with 5.0L V8 engine, 450 HP, and Brembo performance brakes."
+    },
+    {
+      "id": "C104_EV",
+      "c_name": "Tesla Model 3",
+      "c_price": 4200000,
+      "c_stock": 10,
+      "c_image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=800",
+      "c_category": "Electric",
+      "c_description": "2024 Tesla Model 3 Long Range with 358 miles range, Autopilot, and 15.4-inch display."
+    },
+    {
+      "id": "C105_Lu",
+      "c_name": "BMW 5 Series",
+      "c_price": 7200000,
+      "c_stock": 4,
+      "c_image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=800",
+      "c_category": "Luxury",
+      "c_description": "2024 BMW 530i with 2.0L TwinPower Turbo, 248 HP, and iDrive 8.5 system."
+    },
+    {
+      "id": "C106_Se",
+      "c_name": "Hyundai Elantra",
+      "c_price": 1800000,
+      "c_stock": 12,
+      "c_image": "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?q=80&w=800",
+      "c_category": "Sedan",
+      "c_description": "2024 Hyundai Elantra with 2.0L engine, 147 HP, and 10.25-inch touchscreen."
+    },
+    {
+      "id": "C107_SU",
+      "c_name": "Kia Sportage",
+      "c_price": 3100000,
+      "c_stock": 7,
+      "c_image": "https://images.unsplash.com/photo-1609521263047-f8f205293f24?q=80&w=800",
+      "c_category": "Sedan",
+      "c_description": "2024 Kia Sportage with 1.6L Turbo, 180 HP, dual panoramic curved display."
+    },
+    {
+      "id": "C108_EV",
+      "c_name": "Tata Nexon EV",
+      "c_price": 1650000,
+      "c_stock": 15,
+      "c_image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?q=80&w=800",
+      "c_category": "Electric",
+      "c_description": "2024 Tata Nexon EV Max with 437 km range, fast charging, and connected car tech."
+    },
+    {
+      "id": "C109_Lu",
+      "c_name": "Mercedes-Benz C-Class",
+      "c_price": 6800000,
+      "c_stock": 10,
+      "c_image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=800",
+      "c_category": "SUV",
+      "c_description": "2024 Mercedes C 300 with 2.0L turbo, 255 HP, MBUX infotainment, and ambient lighting."
+    },
+    {
+      "c_name": "KIA",
+      "c_price": 890000,
+      "c_stock": 58,
+      "c_image": "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/192817/seltos-exterior-right-front-three-quarter-50.png?isig=0&q=80",
+      "c_category": "SUV",
+      "c_description": "Kia Seltos price in India starts from ₹ 10.99 Lakh. Seltos is available in 12 colours - Imperial Blue, Aurora Black Pearl, Gravity Grey, Morning Haze, Pewter Olive, Ivory Silver Gloss, Magma Red, Frost Blue, Glacier White Pearl, Matte Graphite, Glacier White with Aurora Black roof, and Magma Red with Aurora Black roof. ",
+      "id": "5TVoDuIMjyA"
+    },
+    {
+      "c_name": "12345",
+      "c_price": 23456,
+      "c_stock": 345,
+      "c_image": "1234567",
+      "c_category": "SUV",
+      "c_description": "23456",
+      "id": "P18AjdGR_-0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
